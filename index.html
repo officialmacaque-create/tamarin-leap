@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tamarin Leap</title>
+<meta name="description" content="A multiplayer VR game where you run, jump and climb through a forest with your own arms.">
+<link rel="icon" href="icon.png">
+<style>
+@font-face { font-family: "Press Start 2P"; src: url("PressStart2P-Regular.ttf"); font-display: swap; }
+:root { --bark: #1d120b; --wood: #2c1b10; --cream: #ffeec0; --text: #e9dcc0; --orange: #ff9a2e; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bark); color: var(--text); font: 18px/1.6 system-ui, sans-serif; }
+img { display: block; width: 100%; height: auto; }
+a { color: var(--orange); text-underline-offset: 3px; }
+a:hover { color: var(--cream); }
+a:focus-visible { outline: 3px solid var(--orange); outline-offset: 4px; }
+h1, h2 { font-family: "Press Start 2P", monospace; font-weight: 400; color: var(--cream); text-wrap: balance; }
+h2 { font-size: clamp(1.05rem, 2.4vw, 1.5rem); line-height: 1.5; margin: 0 0 1rem; }
+p { margin: 0 0 1rem; max-width: 60ch; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 1.25rem; }
+
+.hero { min-height: min(88vh, 820px); display: flex; align-items: flex-end; background: linear-gradient(rgba(29,18,11,.1) 30%, rgba(29,18,11,.94)), url("forest.jpg") center / cover; }
+.hero .wrap { width: 100%; padding-bottom: 3.5rem; }
+h1 { font-size: clamp(2rem, 8.5vw, 5.5rem); line-height: 1.2; margin: 0 0 1.5rem; color: var(--orange); text-shadow: .07em .07em 0 var(--bark); }
+h1 span { display: block; color: var(--cream); }
+.hero p { font-size: 1.2rem; color: var(--cream); max-width: 44ch; }
+.status { display: inline-block; margin: .5rem 0 0; padding: .6rem 1rem; background: var(--orange); color: var(--bark); font-weight: 650; }
+
+.row { display: grid; grid-template-columns: 1.35fr 1fr; gap: 3rem; align-items: center; padding: 4rem 0 0; }
+.row.flip { grid-template-columns: 1fr 1.35fr; }
+.row.flip img { order: 2; }
+
+.climb { margin-top: 5rem; background: #8fa6c4 url("onlyup.jpg") center top / cover; }
+.climb .wrap { padding-top: 5rem; padding-bottom: 5rem; }
+.climb div div { background: var(--bark); padding: 2rem; max-width: 28rem; }
+.climb p:last-child { margin: 0; }
+
+.notes { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; padding-top: 4.5rem; padding-bottom: 4.5rem; }
+footer { background: var(--wood); padding: 2.5rem 0; font-size: 1rem; }
+footer p { max-width: 75ch; }
+footer p:last-child { margin: 0; }
+@media (max-width: 760px) {
+  .row, .row.flip, .notes { grid-template-columns: 1fr; gap: 1.5rem; }
+  .row { padding-top: 3rem; }
+  .row.flip img { order: 0; }
+  .climb { background-size: auto 340px; background-repeat: no-repeat; background-color: var(--bark); margin-top: 3.5rem; }
+  .climb .wrap { padding: 300px 1.25rem 0; }
+  .climb div div { padding: 1.5rem 0 0; background: none; }
+  .climb .wrap > div { margin: 0 -1.25rem; padding: 1.5rem 1.25rem 0; background: var(--bark); max-width: none; }
+  .notes { padding-top: 3rem; padding-bottom: 3rem; }
+}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+  <h1>Tamarin <span>Leap</span></h1>
+  <p>Become a tamarin. Use your own arms to run, jump and climb through the forest with other players.</p>
+  <p class="status">Coming to Meta Quest in Early Access</p>
+</div></header>
+
+<main>
+<div class="wrap">
+  <section class="row">
+    <img src="river.jpg" width="1200" height="675" alt="A river splitting in two between tall trees" loading="lazy">
+    <div><h2>Move with your hands</h2>
+    <p>Push off the ground, the branches and the walls to get around. You can swim in the river too.</p></div>
+  </section>
+  <section class="row flip">
+    <img src="stump.jpg" width="1200" height="675" alt="Inside the hollow stump, with a round door and a wooden computer" loading="lazy">
+    <div><h2>Meet in the stump</h2>
+    <p>Pick Casual to hang out or Tag to chase each other. Talk with voice chat, and mute or hide anyone you want on the players board.</p>
+    <p>Spend Tamarin Bucks on cosmetics in the shop.</p></div>
+  </section>
+</div>
+
+<section class="climb"><div class="wrap"><div>
+  <h2>Only Up</h2>
+  <p>A 400 meter tower with 315 jumps and no checkpoints. If you fall, you start again.</p>
+  <p>Reach the top to unlock a badge you can't buy.</p>
+</div></div></section>
+
+<div class="wrap notes">
+  <section><h2>Early Access</h2>
+  <p>The forest, both game modes, the shop and Only Up are in the game now. Expect bugs and changes while we keep building.</p></section>
+  <section><h2>Before you play</h2>
+  <p>Tamarin Leap is for ages 13 and up. It has fast movement, climbing and long falls, so clear some space around you first.</p></section>
+</div>
+</main>
+
+<footer><div class="wrap">
+  <p>Made by MongleStudios. Questions or bugs: <a href="mailto:officialmacaque@gmail.com">officialmacaque@gmail.com</a></p>
+  <p><a href="privacy-policy.html">Privacy policy</a></p>
+  <p>Music: "Monkeys Spinning Monkeys" by Kevin MacLeod (<a href="https://incompetech.com">incompetech.com</a>), licensed under <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons: By Attribution 4.0</a>.</p>
+</div></footer>
+</body>
+</html>
