@@ -26,6 +26,10 @@ h1 { font-size: clamp(2rem, 8.5vw, 5.5rem); line-height: 1.2; margin: 0 0 1.5rem
 h1 span { display: block; color: var(--cream); }
 .hero p { font-size: 1.2rem; color: var(--cream); max-width: 44ch; }
 .status { display: inline-block; margin: .5rem 0 0; padding: .6rem 1rem; background: var(--orange); color: var(--bark); font-weight: 650; }
+.actions { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: .5rem; }
+.actions .status { margin: 0; color: var(--bark); }
+.button { display: inline-block; padding: calc(.6rem - 2px) 1rem; border: 2px solid var(--cream); background: var(--bark); color: var(--cream); font-weight: 650; text-decoration: none; }
+.button:hover { background: var(--cream); color: var(--bark); }
 
 .row { display: grid; grid-template-columns: 1.35fr 1fr; gap: 3rem; align-items: center; padding: 4rem 0 0; }
 .row.flip { grid-template-columns: 1fr 1.35fr; }
@@ -56,7 +60,10 @@ footer p:last-child { margin: 0; }
 <header class="hero"><div class="wrap">
   <h1>Tamarin <span>Leap</span></h1>
   <p>Become a tamarin. Use your own arms to run, jump and climb through the forest with other players.</p>
-  <p class="status">Coming to Meta Quest in Early Access</p>
+  <div class="actions">
+    <p class="status">Coming to Meta Quest in Early Access</p>
+    <a class="button" href="https://discord.gg/tNdMQCxccv">Join our Discord</a>
+  </div>
 </div></header>
 
 <main>
